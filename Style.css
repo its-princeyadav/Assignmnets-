@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    width: 100%;
+    height: 100vh;
+    padding: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.main-container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(90deg, #FFD400 0% 58%, #FAE7B4 58% 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+    border-radius: 20px;
+}
+
+.extra-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 42%;
+    background-color: #FAE7B4;
+    pointer-events: none;
+    z-index: -1;
+    border-radius: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.logo-container {
+    width: 150px;
+}
+
+.logo-container img {
+    width: 100%;
+}
+
+.ham-nav {
+    width: 40px;
+}
+
+.ham-nav img {
+    width: 100%;
+}
+
+.pokemon-info-main-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 120px);
+    width: 100%;
+}
+
+.left-content-container {
+    padding: 40px;
+    flex: 0 0 60%;
+}
+
+.gen-heading {
+    font-size: 22px;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.left-content-container h1 {
+    font-size: 90px;
+    margin: 10px 0;
+}
+
+.left-content-container p {
+    font-size: 16px;
+    line-height: 1.5;
+    width: 60%;
+}
+
+.scroller-count {
+    font-size: 18px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-top: 20px;
+    position: relative;
+    padding-left: 40px;
+}
+
+.scroller-count::before {
+    content: "";
+    display: inline-block;
+    position: absolute;
+    width: 30px;
+    height: 1px;
+    top: 50%;
+    left: 0;
+    background-color: #000;
+    margin-right: 10px
+}
+.right-content-container{
+    flex: 0 0 40%;
+    height: 100%;   
+    position: relative;
+}
+.pikachu-img-container{
+    position: absolute;
+    width: 500px;
+    left: -60%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.pikachu-img-container img{
+    width: 100%;
+}
+.scroller-button{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 100!important;
+    padding-right: 20px;
+    position: absolute;
+    right: 0;bottom: -50%;
+}
+.scroller-button span{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #000;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+.scroller-button span:nth-child(1){
+    background-color: #FFD400;
+}
